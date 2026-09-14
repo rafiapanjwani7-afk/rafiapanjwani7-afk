@@ -1,12 +1,12 @@
- <p align="center">
+<p align="center">
   <img src="https://raw.githubusercontent.com/AkashRajpurohit/AkashRajpurohit/master/assets/github-snake-dark.svg" alt="Snake Animation" width="100%" /> 
 </p> 
 
 <h1 align="center">Hi 👋, I'm Rafia Panjwani</h1>
-<h3 align="center">🚀 Passionate Frontend Developer from Pakistan</h3>
+<h3 align="center">🚀 Frontend Web Developer from Pakistan</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend+Developer;Web+Developer;Open+Source+Contributor;Always+Learning!&center=true&width=500&height=45&color=0844A3&vCenter=true&size=22" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend+Developer;React+%26+Tailwind+CSS;JavaScript+Enthusiast;Always+Learning!&center=true&width=500&height=45&color=00DFA2&vCenter=true&size=22" alt="Typing Animation" />
 </p>
 
 ---
@@ -15,12 +15,13 @@
 
 <img align="right" alt="Coding illustration" width="300" src="https://repository-images.githubusercontent.com/462900780/0a10af70-6cbf-46df-9071-0ff586a3b1d6" />
 
-- 🌱 Currently learning **Web 3.0 & Blockchain**
-- 🎯 Seeking **Junior Front-End & Internship roles**
-- 👯 Looking to collaborate on **Open-Source Projects**
-- 💬 Ask me about **JavaScript, Responsive UI Design & GSAP**
+- 🎓 Learning Web Development at **Saylani Mass IT Training (SMIT)**
+- 💡 Passionate about building interactive, clean, and responsive user interfaces
+- 🎯 Seeking **Junior Frontend Developer & Internship opportunities**
+- 💬 Ask me about **JavaScript, React, Tailwind CSS, GSAP Animations & Supabase**
+- 👯 Open to collaboration on **Open-Source & Web Development Projects**
 - 📫 Reach me at: **rafiapanjwani7@gmail.com**
-- ⚡ Fun fact: **I turn complex UI ideas into smooth user experiences 😄**
+- ⚡ Fun fact: **I love turning complex web ideas into smooth, dark-themed UI experiences 😄**
 
 <br />
 
@@ -28,14 +29,14 @@
 
 ## 🛠 Tech Stack
 
-**Frontend**
+**Languages & Frameworks**
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap" alt="Frontend Tech" />
 </p>
 
-**Tools & Platform**
+**Animations, Backend & Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,supabase,netlify" alt="Tools Tech" />
+  <img src="https://skillicons.dev/icons?i=git,github,supabase,figma,vscode,netlify,vercel" alt="Tools & Platform" />
 </p>
 
 ---
@@ -44,13 +45,16 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **Personal Portfolio** | Responsive personal portfolio featuring clean UI and interactive layouts | `HTML` `CSS` `Bootstrap` |
-| **Landing Pages Collection** | Modern landing page layouts, hero sections, and responsive cards | `Tailwind CSS` `JS` |
-| **BiteDash UI** | Interactive food delivery platform layout with dark/light themes | `HTML` `CSS` `JS` |
+| **Postify** | Task and post management web app with authentication and real-time database | `JavaScript` `GSAP` `Supabase` |
+| **BiteDash** | Modern food delivery homepage with interactive menu search, category filters, and scroll animations | `HTML5` `CSS3` `JavaScript` `GSAP` |
+| **Lost & Found Portal** | Community tracking portal with user feeds, status updates, image uploads, and admin dashboard | `JavaScript` `Supabase` `Surge` |
+| **CampusConnect** | Student networking platform featuring event postings and study partner finder | `HTML` `CSS` `JavaScript` `Supabase` |
+| **ShopVibe** | Modern e-commerce landing page with dynamic UI layouts | `React` `Bootstrap` `Vercel` |
 
 ---
 
 ## 📊 GitHub Analytics
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafiapanjwani7-afk&theme=tokyonight" alt="Rafia's GitHub Streak" />
 </p>
@@ -72,14 +76,14 @@
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" alt="Gmail" width="35" height="35" />
   </a>
 </p>
-
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rafiapanjwani7-afk&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=rafiapanjwani7-afk&label=Profile%20Views&color=00DFA2&style=flat-square" alt="Profile Views" />
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00DFA2&height=4&section=header" width="100%" alt="Divider" />
+</p>
 
 <p align="center">
   ⭐️ <i>Thanks for visiting my profile! Feel free to check out my repositories.</i>
 </p>
-
