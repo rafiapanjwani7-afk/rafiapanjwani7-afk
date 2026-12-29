@@ -5,9 +5,9 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:100B13,45:392342,100:B78ACB&height=220&section=header&text=Rafia%20Panjwani&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" alt="Rafia Panjwani Header"/>
   </a>
 </p>
-<p align="center">
+<!-- <p align="center">
   <img src="https://raw.githubusercontent.com/AkashRajpurohit/AkashRajpurohit/master/assets/github-snake-dark.svg" width="100%" alt="GitHub Snake Animation"/>
-</p>
+</p> -->
 
 <h1 align="center">Hi 👋, I'm Rafia Panjwani</h1>
 
